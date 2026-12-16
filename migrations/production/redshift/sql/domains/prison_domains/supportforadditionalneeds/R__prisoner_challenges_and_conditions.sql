@@ -185,7 +185,8 @@ SELECT b.prison_number,
        b.ethnicity,
        CASE
            WHEN b.has_need IS NULL THEN 'false'
-           WHEN b.has_need THEN 'true' END                       AS has_need,
+           WHEN b.has_need THEN 'true'
+           ELSE 'false' END                                      AS has_need,
        CASE
            WHEN b.has_aln_need IS NULL THEN 'N/A'
            WHEN b.has_aln_need THEN 'true'
